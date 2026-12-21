@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EverAfter wedding planning and event design.">
+  <title>EverAfter | Wedding & Event Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="nav"><a class="brand" href="#">Ever<span>After</span></a><button class="menu" id="menuBtn"
+      aria-label="Toggle navigation">☰</button>
+    <nav id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a
+        href="#work">Our Work</a><a href="#contact" class="nav-cta">Plan Your Day</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">WEDDINGS • CELEBRATIONS • MEMORIES</p>
+        <h1>Your story.<br><em>Beautifully</em> celebrated.</h1>
+        <p>Thoughtful planning and timeless design for celebrations that feel unmistakably yours.</p><a class="btn"
+          href="#contact">Start planning <span>↗</span></a>
+      </div>
+      <div class="hero-photo" role="img" aria-label="Elegant outdoor wedding reception"></div>
+    </section>
+    <section class="intro section" id="about">
+      <p class="eyebrow">A LITTLE ABOUT US</p>
+      <h2>We turn meaningful moments<br>into <em>lasting memories.</em></h2>
+      <p class="narrow">EverAfter is a creative wedding and event planning studio. From the first idea to the final
+        dance, we bring calm organisation, thoughtful details and a personal touch to every celebration.</p>
+      <div class="stats">
+        <div><strong>08+</strong><span>Years of experience</span></div>
+        <div><strong>120+</strong><span>Events celebrated</span></div>
+        <div><strong>100%</strong><span>Heart in every detail</span></div>
+      </div>
+    </section>
+    <section class="section services" id="services">
+      <p class="eyebrow">WHAT WE DO</p>
+      <h2>Beautifully planned,<br><em>perfectly personal.</em></h2>
+      <div class="cards">
+        <article><span>01</span>
+          <h3>Full Wedding Planning</h3>
+          <p>Complete planning, vendor coordination, budgets and timelines from beginning to end.</p>
+        </article>
+        <article><span>02</span>
+          <h3>Event Styling & Design</h3>
+          <p>Colour palettes, floral concepts and thoughtful spaces that bring your vision to life.</p>
+        </article>
+        <article><span>03</span>
+          <h3>Day-of Coordination</h3>
+          <p>Calm, detailed coordination so you can enjoy every moment of your celebration.</p>
+        </article>
+      </div>
+    </section>
+    <section class="work section" id="work">
+      <p class="eyebrow">SELECTED CELEBRATIONS</p>
+      <h2>Moments made <em>memorable.</em></h2>
+      <div class="gallery"><img
+          src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85"
+          alt="Wedding table and floral decor"><img
+          src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=85"
+          alt="Elegant wedding reception"><img
+          src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85"
+          alt="Wedding ceremony setup"></div>
+    </section>
+    <section class="section details">
+      <div>
+        <p class="eyebrow">OUR APPROACH</p>
+        <h2>Creativity meets<br><em>careful planning.</em></h2>
+        <p>Our skills include event management, vendor communication, budget planning, creative styling, timeline
+          management and client service.</p>
+      </div>
+      <div class="about-details">
+        <h3>Our Expertise</h3>
+        <p>We specialize in creating beautiful and memorable wedding celebrations with creativity,care and attention to
+          detail. </p>
+        <h3>Our Skills</h3>
+        <p>Wedding Planning.Event Management. Venue Selection. Decoration. Budget Management. Vendor Coordination</p>
+        <h3>Our Experience</h3>
+        <p>Wedding Ceremonies. Engagement Parties. Reception Events. Pre-Wedding Celebrations</p>
+        <h3>Our Promise</h3>
+        <p>We turn your special moments into unforgettable memories through thoughtful planning and elegant designs.</p>
+      </div>
+    </section>
+    <section class="contact section" id="contact">
+      <p class="eyebrow">LET'S CREATE SOMETHING SPECIAL</p>
+      <h2>Your day starts with<br><em>a conversation.</em></h2>
+      <form id="contactForm">
+        <div class="form-row"><input name="name" placeholder="Your name" required><input name="email" type="email"
+            placeholder="Email address" required></div><select name="event" required>
+          <option value="">Choose event type</option>
+          <option>Wedding</option>
+          <option>Engagement</option>
+          <option>Reception</option>
+          <option>Other celebration</option>
+        </select><textarea name="message" rows="4" placeholder="Tell us a little about your plans..."
+          required></textarea><button class="btn" type="submit">Send enquiry ↗</button>
+        <p id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#">Ever<span>After</span></a>
+    <p>Thoughtfully planned. Beautifully remembered.</p><small>© <span id="year"></span> EverAfter Events. Demo
+      portfolio project.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
